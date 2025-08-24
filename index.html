@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Notes Hub</title>
+    <!-- <link rel="stylesheet" href="styles.css"> -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="/styles.css" />
+  <!-- <link rel="stylesheet" href="/auth.css" /> -->
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <div class="logo" onclick="window.location.href='index.html'" style="cursor: pointer;">
+                <div class="logo-icons">
+                    <i data-lucide="book-open-check"></i>
+                    <i data-lucide="graduation-cap" class="cap-icon"></i>
+                    <i data-lucide="card"></i>
+                </div>
+                <h1><span>College</span> Notes Hub</h1>
+            </div>
+            <div class="auth-buttons">
+                <button class="auth-btn login-btn" onclick="handleLogin()">Log In</button>
+                <button class="auth-btn signup-btn" onclick="handleSignup()">Sign Up</button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-overlay"></div>
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Your Academic Journey, <span>Organized</span></h1>
+                    <p>Share, collaborate, and excel in your studies with our comprehensive note-sharing platform</p>
+                    <div class="search-container">
+                        <div class="search-box">
+                            <i data-lucide="search"></i>
+                            <input id="searchInput" type="text" placeholder="Search for Modules...." class="search-box"/>
+                        </div>
+                        <div id="searchResults" class="search-results">
+                            <!-- Dynamic search results will appear here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+          <div class="wave">
+                <svg viewBox="0 0 1440 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0 200L48 185.2C96 170.3 192 140.7 288 140.7C384 140.7 480 170.3 576 155.3C672 140.3 768 81 864 66C960 51 1056 81 1152 96C1248 111 1344 111 1392 111H1440V200H1392C1344 200 1248 200 1152 200C1056 200 960 200 864 200C768 200 672 200 576 200C480 200 384 200 288 200C192 200 96 200 48 200H0Z" fill="white"/>
+                </svg>
+            </div>
+        </section>
+
+        <section class="features container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="book-open"></i>
+                    </div>
+                    <h3>Organized Content</h3>
+                    <p>All your study materials in one place, neatly categorized by department</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="users"></i>
+                    </div>
+                    <h3>Collaborative Learning</h3>
+                    <p>Share and access notes from your peers to enhance your understanding</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="clock"></i>
+                    </div>
+                    <h3>Quick Access</h3>
+                    <p>Instantly find the materials you need, when you need them</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="shield"></i>
+                    </div>
+                    <h3>Secure Storage</h3>
+                    <p>Your academic materials are safe and protected</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="year-selector container">
+            <div class="card">
+                <h2>Select Your Branch</h2>
+                <div class="year-grid">
+                    <!-- Department buttons will be inserted by JavaScript -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>About Us</h3>
+                    <p>College Notes Hub is your ultimate platform for organizing and sharing academic materials. We make learning collaborative and efficient.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="/suppot/index.html">Support</a></li>
+                        
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>Have questions? Reach out to us at<br>
+                        <a href="mailto:aryankumar.te23@bmsce.ac.in">support@collegenoteshub.com</a>
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© <span id="year"></span> College Notes Hub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Include auth.js before script.js -->
+    <script src="auth.js"></script>
+    <script src="script.js"></script>
+    <script src="des.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!-- page2.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Other page</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <div class="logo-icons">
+                    <i data-lucide="book-open-check"></i>
+                    <i data-lucide="graduation-cap"></i>
+                    <i data-lucide="card"></i>
+                </div>
+                <h1><span>College</span> Notes Hub</h1>
+            </a>
+            <div class="auth-buttons">
+                <button class="auth-btn login-btn" onclick="handleLogin()">Log In</button>
+                <button class="auth-btn signup-btn" onclick="handleSignup()">Sign Up</button>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <h1>My other page</h1>
+    </main>
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>About Us</h3>
+                    <p>College Notes Hub is your ultimate platform for organizing and sharing academic materials.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>Questions? Email us at:<br>
+                        <a href="mailto:support@collegenoteshub.com">support@collegenoteshub.com</a>
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© <span id="year"></span> College Notes Hub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Include auth.js only -->
+    <script src="auth.js"></script>
+</body>
+</html>
